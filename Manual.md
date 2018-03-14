@@ -1,4 +1,6 @@
-## Usage(사용법)
+This is English Manual.
+
+## Usage
 1. Press green `clone or download` button on the right top to download the zip file.
 1. Open `clap_switcher.ino` using Arduino IDE.
 1. Connect Arduino to PC and press upload!
